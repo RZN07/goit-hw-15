@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HW15</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <!-- Task 1: Bookmarks -->
+  <div class="container" id="bookmarkApp">
+    <h1>Закладки</h1>
+    <input type="text" id="bookmarkInput" placeholder="URL">
+    <button id="addBookmarkBtn">Додати</button>
+    <ul id="bookmarkList"></ul>
+  </div>
+
+  <!-- Task 2: Form -->
+  <div class="container" id="formApp">
+    <h1>Форма</h1>
+    <input type="text" id="username" placeholder="Логін">
+    <input type="password" id="password" placeholder="Пароль">
+    <button id="saveBtn">Зберегти</button>
+  </div>
+
+  <!-- Task 3: Products with Handlebars + search -->
+  <div class="container" id="productsApp">
+    <h1>Продукти</h1>
+    <input type="text" id="searchInput" placeholder="Пошук продуктів...">
+    <div id="productList"></div>
+  </div>
+
+  <script type="module" src="./js/bookmarks.js"></script>
+  <script type="module" src="./js/form.js"></script>
+  <script type="module" src="./js/products.js"></script>
+</body>
+</html>
